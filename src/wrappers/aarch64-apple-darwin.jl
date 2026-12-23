@@ -4,19 +4,19 @@ export libscsdir, libscsindir
 using libblastrampoline_jll
 using LLVMOpenMP_jll
 JLLWrappers.@generate_wrapper_header("SCS")
-JLLWrappers.@declare_library_product(libscsdir, "@rpath/libscsdir.3.3.dylib")
-JLLWrappers.@declare_library_product(libscsindir, "@rpath/libscsindir.3.3.dylib")
+JLLWrappers.@declare_library_product(libscsindir, "@rpath/libscsindir.3.4.dylib")
+JLLWrappers.@declare_library_product(libscsdir, "@rpath/libscsdir.3.4.dylib")
 function __init__()
     JLLWrappers.@generate_init_header(libblastrampoline_jll, LLVMOpenMP_jll)
     JLLWrappers.@init_library_product(
-        libscsdir,
-        "lib/libscsdir.3.3.dylib",
+        libscsindir,
+        "lib/libscsindir.3.4.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
-        libscsindir,
-        "lib/libscsindir.3.3.dylib",
+        libscsdir,
+        "lib/libscsdir.3.4.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 

@@ -1,160 +1,160 @@
 [[SCS]]
 arch = "aarch64"
-git-tree-sha1 = "b240f3cbb732153fb8f1ca5599907b659483b334"
+git-tree-sha1 = "ddcecf4dba02fac6318bd035395debd450d93134"
 os = "macos"
 
     [[SCS.download]]
-    sha256 = "7f042e77000060f04a2b56ab32a8e61d673c6e2336ce745b9de033aaebf5706b"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.aarch64-apple-darwin.tar.gz"
+    sha256 = "573d16795a76e7b2b55eee3645c68f302c1c9b762b10966e156c69791c983a2b"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.aarch64-apple-darwin.tar.gz"
 [[SCS]]
 arch = "aarch64"
-git-tree-sha1 = "24eeb5cd1becc32ec2a1c519297cb9e10923c99b"
+git-tree-sha1 = "33c627a6fec360bbe4a2488e92f306f35e3f948c"
 libc = "glibc"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "1a19af8e34b0b60619c9e285de1bb16cb347078f05b401dece265f840a49862e"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.aarch64-linux-gnu.tar.gz"
+    sha256 = "57898af296b25a0b69d529880d3b7d8f517fc16881d7a8abad9630917896b2f7"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.aarch64-linux-gnu.tar.gz"
 [[SCS]]
 arch = "aarch64"
-git-tree-sha1 = "23775eb0b0ce2509a1e42366b97f2d80371eadf9"
+git-tree-sha1 = "777492d80bec04e124080d7479deeb8f9ce38578"
 libc = "musl"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "d44c0e8e65834c4ffebab95aa5182ce221030cdca9193f5c34c8f259f0a4051e"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.aarch64-linux-musl.tar.gz"
+    sha256 = "bed47717073f83c0ccc813c155cc43b66ff640fc1fdd9853b47a9d24999dd861"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.aarch64-linux-musl.tar.gz"
 [[SCS]]
 arch = "aarch64"
-git-tree-sha1 = "0a43d00f04f3b929765f3aa2e18263cfa9406eae"
+git-tree-sha1 = "a1cd67073e5e4752c25b96f8de3513909effeaf6"
 os = "freebsd"
 
     [[SCS.download]]
-    sha256 = "592e041aeb12a5246fb7574b8f202b3c371f109c79202396991be8317fcebc34"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "a0e9b3d7b7848e606682e78275ee726219a053a093bb8b9f9887d341fbf15b7c"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.aarch64-unknown-freebsd.tar.gz"
 [[SCS]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "90e37199922044a061665c678e4af906de50c193"
+git-tree-sha1 = "b03a588d06c1a1c49a645fb7d96bbcdf960f9e6b"
 libc = "glibc"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "b3d4e3ba5c792330bb53a15e279f2f758c13d575fc388ece368c30120ef00e40"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "8f01882b9e5c06371a35bf0cecdf9221d15a33f416d5ad9a4eedbe04a5dc5130"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.armv6l-linux-gnueabihf.tar.gz"
 [[SCS]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "f343e02b5944fcf6632f201a5b57b5de07375b25"
+git-tree-sha1 = "55bc0a646357a6be76114259122358e90d1374a5"
 libc = "musl"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "caa076d8489f39573ebb417d40c7c3aff13df3b2789e855dbbff891cc13141fb"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "626700bbed04abfd3dcc281d532884145565cf4f477bfad83df2ed907958caff"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.armv6l-linux-musleabihf.tar.gz"
 [[SCS]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "e39500d0aa4cefd3aa1c7fdf7093a1503d42b080"
+git-tree-sha1 = "14103bb7ad1a595aef9ee7603712a319928db17b"
 libc = "glibc"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "ed5d0446f18a6d53b32482675d1e485e8da27816609f500fb57e9cefde0b4502"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "e37277d2c80a2099c41fc3d35738f043927352247ede9ff47e8bec2a638ee6eb"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.armv7l-linux-gnueabihf.tar.gz"
 [[SCS]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "d43ab43571e327e0e693359f7e64906577d21cfc"
+git-tree-sha1 = "aa8a8e5877d5c7115bd0dade66ccc39733117b98"
 libc = "musl"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "bde0e10252b730360d72c39a2621be6d8a4e89ed0a36d91324f330e2614df638"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "e9e290e9bceb46fa244f01463f2f827baef775eaff7d6d90aca3469ad6bb0ac1"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.armv7l-linux-musleabihf.tar.gz"
 [[SCS]]
 arch = "i686"
-git-tree-sha1 = "5975c55238fb497b4244aacdfc2cd5541c98cc04"
+git-tree-sha1 = "1f98e40bd95f2a60d5fa302febebf894cfd49693"
 libc = "glibc"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "8efe778904dca214012d9e4b65a3d2a787dde0212127c8302fc76a5c4a411e0e"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.i686-linux-gnu.tar.gz"
+    sha256 = "b2f4f5e5624eaf512ac877e931cdbf86cf5fdb31c0e03a40bfd44349ed345234"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.i686-linux-gnu.tar.gz"
 [[SCS]]
 arch = "i686"
-git-tree-sha1 = "7d5f1514f6e2495515e763f0c7f28ebe5eb6708d"
+git-tree-sha1 = "080c76790627e3dfb4fb72237d740835b98b0bd6"
 libc = "musl"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "9af133faa82a85a2404da49d995a269fda1e0ab165932305e71c6c6152442c56"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.i686-linux-musl.tar.gz"
+    sha256 = "d99a903209b580ed77f01ba9983929f332001d32f806d742511a6eff9dcc6758"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.i686-linux-musl.tar.gz"
 [[SCS]]
 arch = "i686"
-git-tree-sha1 = "401617ad45a3f36bbb2506bc8b19a0fe41849cd5"
+git-tree-sha1 = "c57e8adcc8379dca19286d9c1b91b42b0807b45d"
 os = "windows"
 
     [[SCS.download]]
-    sha256 = "d953990132757d3b135e47b1cfe58e4103600976e9ed4411ac04074fdc3b8cb2"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.i686-w64-mingw32.tar.gz"
+    sha256 = "26c5758e57187eba861d3786a4f70f58f0044285bd57d0e8e44f6f2b45adaea8"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.i686-w64-mingw32.tar.gz"
 [[SCS]]
 arch = "powerpc64le"
-git-tree-sha1 = "d237d816255aef69eba3cfed4338d9fccac696e5"
+git-tree-sha1 = "afc8b794006f6d108b25deeb5daebf6695a6c418"
 libc = "glibc"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "a2aa539739d47b1b9ffa612c3d5ee318f5d6e0d8f40d24e24e6a13c3aa0ef870"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "35b6069691a89b12a37f4481deb0352ea6d4ccdb9db540a923dd42fa4ba033c9"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.powerpc64le-linux-gnu.tar.gz"
 [[SCS]]
 arch = "riscv64"
-git-tree-sha1 = "25dd5163c2898738567f0bbd8bac3e660e5f4b00"
+git-tree-sha1 = "31705813c0c3bfd299b9ce674adaf43e363cef1f"
 libc = "glibc"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "9f2ce651289ca0361a232f4572da9dfc18e7fea02dbc66c5c7949eb64d1cd02f"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.riscv64-linux-gnu.tar.gz"
+    sha256 = "234b556c8579e60ec0504eff10515d3f76216413a3fa41380bdc684ee3c6fcc8"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.riscv64-linux-gnu.tar.gz"
 [[SCS]]
 arch = "x86_64"
-git-tree-sha1 = "28c8f49c26a9338f141108905c9ad34536af765f"
+git-tree-sha1 = "73543306c98abc046625f7cd4f6f6b6bcfeff194"
 os = "macos"
 
     [[SCS.download]]
-    sha256 = "89c16c6bbe070f8cc9b1f1d98a22fb8a9e553dc68ca2f8e87de20c4e675bbc3a"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.x86_64-apple-darwin.tar.gz"
+    sha256 = "449c28520af096f9f03095af5e77a49e1b5ced4adb593d664016b752fa49c08e"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.x86_64-apple-darwin.tar.gz"
 [[SCS]]
 arch = "x86_64"
-git-tree-sha1 = "76c944b177119ac05cb0198b2a7406a6e20e3d0b"
+git-tree-sha1 = "f6fb6fbf6d51fe43bcd34b691dacf251c7e7f0e2"
 libc = "glibc"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "aa19fd9fad76efcbd5da2ba317d744e918b3aa4bc527319875e65e042d3c7f53"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.x86_64-linux-gnu.tar.gz"
+    sha256 = "5a6d002e0f1f43b05861698f8eb56609da1c3cc336cbcf641e342bc48799c33d"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.x86_64-linux-gnu.tar.gz"
 [[SCS]]
 arch = "x86_64"
-git-tree-sha1 = "27455587d9eb9b0f4205ef7af4bb638c35f4eae2"
+git-tree-sha1 = "b916f46643a88d30c3f9c1e14364132806955a45"
 libc = "musl"
 os = "linux"
 
     [[SCS.download]]
-    sha256 = "da67007f39f0fe5a89cee4196a187b5703caf3fd72b4be2b508b9683ff32017b"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.x86_64-linux-musl.tar.gz"
+    sha256 = "39e630d9868db3cf37af1b6847d1b79de543fa5a6df05ca8c3a069219359c3ae"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.x86_64-linux-musl.tar.gz"
 [[SCS]]
 arch = "x86_64"
-git-tree-sha1 = "96d930a9242acb6365f19eebd8884f6edb6e6eeb"
+git-tree-sha1 = "068f0cbb90808f420a31492b4ce47736e0743a44"
 os = "freebsd"
 
     [[SCS.download]]
-    sha256 = "2da43a6ae0094b2fa8d5f026346af4300110135a735d1867c26fd7b1f49ac527"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "36650973ac22706fc1e57f90603d5dfcfe658a8ec8881245bb60d0cfaf9920dd"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.x86_64-unknown-freebsd.tar.gz"
 [[SCS]]
 arch = "x86_64"
-git-tree-sha1 = "a1b0c6b2b476770efb7bea793442b0980e8f2856"
+git-tree-sha1 = "cb7407b5a6e38587ad7f421fa8a999906049cea9"
 os = "windows"
 
     [[SCS.download]]
-    sha256 = "2793be0de9693ff9cea7e0fb009e291fd52c5b0e1d09dd6821726e2d559684de"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.300.100+0/SCS.v300.300.100.x86_64-w64-mingw32.tar.gz"
+    sha256 = "d1699898f2197a6d7bd282919b511ad6b80e621ade986b00ee2b2ad1513c314d"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_jll.jl/releases/download/SCS-v300.400.0+0/SCS.v300.400.0.x86_64-w64-mingw32.tar.gz"

@@ -4,19 +4,19 @@ export libscsdir, libscsindir
 using libblastrampoline_jll
 using CompilerSupportLibraries_jll
 JLLWrappers.@generate_wrapper_header("SCS")
-JLLWrappers.@declare_library_product(libscsdir, "libscsdir.dll")
 JLLWrappers.@declare_library_product(libscsindir, "libscsindir.dll")
+JLLWrappers.@declare_library_product(libscsdir, "libscsdir.dll")
 function __init__()
     JLLWrappers.@generate_init_header(libblastrampoline_jll, CompilerSupportLibraries_jll)
     JLLWrappers.@init_library_product(
-        libscsdir,
-        "bin\\libscsdir.dll",
+        libscsindir,
+        "bin\\libscsindir.dll",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
-        libscsindir,
-        "bin\\libscsindir.dll",
+        libscsdir,
+        "bin\\libscsdir.dll",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
